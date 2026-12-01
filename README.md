@@ -12,4 +12,6 @@ DIABETES COLAB: https://colab.research.google.com/drive/1cTE8BGMFBslFwYNNmRzxLpQ
 
 DDG COLAB: https://colab.research.google.com/drive/1BTGUiCg5eX-cz3uhHQpeVcLiKh6X9ZOn?usp=sharing
 
+FlourCode: https://www.kaggle.com/code/venzelele/plmseminar
+
 
