@@ -14,5 +14,4 @@ DDG COLAB: https://colab.research.google.com/drive/1BTGUiCg5eX-cz3uhHQpeVcLiKh6X
 
 FlourCode: https://www.kaggle.com/code/venzelele/plmseminar
 
-VAE: https://colab.research.google.com/drive/1K84Oci0P4MZ_c-75urjHU0fWOaU2KtXY?usp=sharing
-
+VAE: https://colab.research.google.com/drive/1-Ew8tUERlE77r4tweg3tIqcdfuvLATXr?usp=sharing 
