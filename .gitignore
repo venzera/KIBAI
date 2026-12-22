@@ -1,0 +1,8 @@
+.DS_Store
+.cursor/
+_черновики/
+**/Chromosome-Images/
+**/__pycache__/
+*.pt
+*.pt2
+.ipynb_checkpoints/
